@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "GGX",
+  "IG ",
+  "I  "
+ ],
+ "key": {
+  "G": {
+   "item": "gravedad:gravitonio"
+  },
+  "X": {
+   "item": "gravedad:singularidad"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "id": "gravedad:canon_gravitatorio",
+  "count": 1
+ }
+}

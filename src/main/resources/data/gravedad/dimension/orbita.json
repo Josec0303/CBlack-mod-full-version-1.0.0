@@ -1,0 +1,18 @@
+{
+ "type": "gravedad:orbita",
+ "generator": {
+  "type": "minecraft:flat",
+  "settings": {
+   "biome": "gravedad:orbita",
+   "features": true,
+   "lakes": false,
+   "layers": [
+    {
+     "block": "minecraft:structure_void",
+     "height": 1
+    }
+   ],
+   "structure_overrides": []
+  }
+ }
+}

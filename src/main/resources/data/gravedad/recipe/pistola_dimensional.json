@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SSS",
+  "SCS",
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "item": "gravedad:singularidad"
+  },
+  "C": {
+   "item": "gravedad:canon_gravitatorio"
+  }
+ },
+ "result": {
+  "id": "gravedad:pistola_dimensional",
+  "count": 1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " G ",
+  "GXG",
+  " G "
+ ],
+ "key": {
+  "G": {
+   "item": "gravedad:gravitonio"
+  },
+  "X": {
+   "item": "gravedad:singularidad"
+  }
+ },
+ "result": {
+  "id": "gravedad:bomba_agujero_negro",
+  "count": 2
+ }
+}

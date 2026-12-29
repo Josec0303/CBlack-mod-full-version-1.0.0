@@ -1,0 +1,7 @@
+{
+ "variants": {
+  "": {
+   "model": "gravedad:block/piedra_gravitatoria"
+  }
+ }
+}

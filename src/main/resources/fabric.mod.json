@@ -1,0 +1,24 @@
+{
+ "schemaVersion": 1,
+ "id": "gravedad",
+ "version": "3.5.0",
+ "name": "Agujeros Negros",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.gravedad.Gravedad"
+  ],
+  "client": [
+   "com.gravedad.GravedadClient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.16.0",
+  "minecraft": "1.21.1",
+  "java": ">=21",
+  "fabric-api": "*"
+ },
+ "mixins": [
+  "gravedad.mixins.json"
+ ]
+}

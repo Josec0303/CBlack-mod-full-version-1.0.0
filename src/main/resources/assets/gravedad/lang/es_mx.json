@@ -1,0 +1,18 @@
+{
+ "block.gravedad.roca_lunar": "Roca lunar",
+ "block.gravedad.piedra_gravitatoria": "Piedra gravitatoria",
+ "block.gravedad.mena_gravitonio": "Mena de gravitonio",
+ "block.gravedad.mena_singularidad": "Mena de singularidad",
+ "item.gravedad.gravitonio": "Gravitonio",
+ "item.gravedad.singularidad": "Singularidad",
+ "item.gravedad.pico_gravitonio": "Pico de gravitonio",
+ "item.gravedad.espada_gravitonio": "Espada de gravitonio",
+ "item.gravedad.bomba_agujero_negro": "Bomba de agujero negro",
+ "item.gravedad.canon_gravitatorio": "Cañón gravitatorio",
+ "item.gravedad.cohete_lunar": "Cohete lunar",
+ "entity.gravedad.bomba": "Bomba",
+ "entity.gravedad.agujero_negro": "Agujero negro",
+ "entity.gravedad.grieta": "Grieta gravitatoria",
+ "entity.gravedad.cohete": "Cohete lunar",
+ "item.gravedad.pistola_dimensional": "Pistola dimensional"
+}

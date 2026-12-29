@@ -1,0 +1,12 @@
+{
+ "required": true,
+ "package": "com.gravedad.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "client": [
+  "DeformarMixin",
+  "CamaraMixin"
+ ],
+ "injectors": {
+  "defaultRequire": 1
+ }
+}
